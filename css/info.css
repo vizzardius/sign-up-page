@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.signUp{
+   background-color: rgba(255, 255, 255,.7);
+   width: 490px;
+   height: auto;
+   border: 1px solid black;
+   border-radius: 20px;
+   margin-left: 90px;
+   margin-top: 150px;
+}
+
+h1{
+   font-family: 'Inter';
+   font-weight: 700 bold;
+   font-size: 36px;
+   line-height: 100%;
+   letter-spacing: 0%;
+   text-align: center;
+}
+
+.emailInput,.passwordInput{
+   background-color: white;
+   width: 370px;
+   height: 40px;
+   margin-left: 50px;
+   margin-top: 20px;
+   border-radius: 10px;
+   padding-left: 20px;
+   font-weight: 600;
+   font-size: 15px;
+   border: none;
+}
+
+.birthDate{
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   margin-left: 50px;
+   gap: 30px;
+   margin-top: 30px;
+}
+
+.birthDate input{
+   box-sizing: border-box;
+   width: 80px;
+   height: 40px;
+   padding-left: 10px;
+   font-weight: 600;
+   font-size: 15px;
+   border: none;
+   border-radius: 10px;
+}
+
+.signUpButton{
+   width: 395px;
+   height: 40px;
+   margin-top: 20px;
+   margin-left: 50px;
+   border-radius: 10px;
+   margin-bottom: 30px;
+   background-color: rgba(196, 173, 129);
+   font-weight: 600;
+   font-size: 20px;
+   color: white;
+   border: none;
+   transition: transform 0.3 ease;
+}
+
+@media (hover: hover) {
+   .signUpButton:hover{
+      transform: scale(1.05);
+   }
+}
+
+.hiddenText{
+   font-size: 18px;
+   color: red;
+   font-weight: bold;
+}
